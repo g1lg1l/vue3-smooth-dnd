@@ -11,11 +11,11 @@
   "dependencies": {
     "@heroicons/vue": "^2.2.0",
     "vue": "^3.5.0",
-    "vue-router": "^5.5.3"
+    "vue-router": "^5.7.7"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.0",
-    "@vitejs/plugin-vue": "^6.0.11",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-vue": "^6.1.2",
     "tailwindcss": "^4.3.5",
     "vite": "^8.0.0"
   }
